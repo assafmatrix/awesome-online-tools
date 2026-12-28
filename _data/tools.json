@@ -5842,6 +5842,14 @@
     "featured": false
   },
   {
+    "name": "4Dev JPG to WebP Converter",
+    "url": "https://4dev.net/jpg-to-webp",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Convert JPG photos to smaller WebP images for websites in your browser, without uploading files or creating an account.",
+    "featured": false
+  },
+  {
     "category": "Pets / Animal Care",
     "description": "Check whether foods, houseplants, essential oils and household products are safe or toxic for cats.",
     "featured": false,
